@@ -20,4 +20,4 @@ O aplicativo será organizado de maneira que o usuário possa criar seu próprio
 
 Do mesmo modo, ao não realizar suas atividades programadas, o usuário perderá pontos, retrocedendo no ranking do aplicativo. Para incentivar ainda mais o aluno a continuar sua rotina de estudos, o acúmulo de certa quantidade de pontos levaria a novas informações e habilidades. O aplicativo será feito a partir de um software de desenvolvimento de aplicativos para dispositivos móveis, como, por exemplo, o CoronaSDK.
 
-Nota: Modelo de pré-projeto da instituição vide [página principal](xau) [página principal[Home]]
+Nota: Modelo de pré-projeto da instituição vide [página principal](Home).
